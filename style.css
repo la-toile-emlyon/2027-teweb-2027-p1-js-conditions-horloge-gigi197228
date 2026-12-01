@@ -15,25 +15,33 @@ body {
 
 #clock {
    font-size: 12vmax;
-   color: black;
+   /* color: black; */
 }
 
 /* Matin (6h - 12h) */
 .morning {
-   
+   background-color: aqua;
+   color: blue;
+   background-image: url("https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTpCC_NoRmyAqlnzFGXQ91pgnBmSw9kn5d6On0FNCbMJl9DkuBMOPOuWGAHR1D-Wd9npXU-tRHH0jSVmIt7zNEbbGgPSIvUh4Gkd9d66Mwq4tlNLF6IFe3cAoq43cEot41qkN6JdwI&usqp=CAc");
 }
 
 /* Après-midi (12h - 18h) */
 .afternoon {
-   
+   background-color: yellow;
+   color: orangered;
+   background-image: url("https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTcSUp5gI4Ug8-Xp394uRJhoVbYpfyNsAVaYBCDaPNdTigbVfOyI__5zo_ehwUTAhgbMN3hMjoycq6cxAVMqSQdYhn9bueCH_k8q2glUqA4JLgMYqfyc_BsAOwbp8DXRcJlaokSRw&usqp=CAc");
 }
 
 /* Soir (18h - 21h) */
 .evening {
-   
+   background-color: orange;
+   color: brown;
+   background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4OdlSATpl8SCJlBQk001ZZE3UVoU3_wRsDyv2JtOxnA&s=10");
 }
 
 /* Nuit (21h - 6h) */
 .night {
-   
+   background-color: gray;
+   color: darkgreen;
+   background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6_PWN-rl2eZCaeYx7BsKTsji5iKYSOeRWTOpdBJHJGg&s=10");
 }
